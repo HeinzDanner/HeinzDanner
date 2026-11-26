@@ -1,0 +1,41 @@
+## Hi, I'm Heinz
+
+**Java developer with 11+ years on SIMDRIVE 3D**, a 3D multibody simulation platform used by car manufacturers
+and suppliers worldwide — after three years of Java in research at TU Berlin. Diplom in biology (equivalent to an
+M.Sc.), FU Berlin, grade "very good". Today I bring Java together with GIS, web maps and local AI.
+
+What I enjoy most: complex domain logic in long-lived software, and keeping it correct with tests and clean
+structure.
+
+### Experience
+
+**Software developer · CONTECS engineering services, Berlin · 2014–2025**
+
+Java desktop software for SIMDRIVE 3D: Swing and JavaFX user interfaces, a wizard for gear geometry parameters,
+post-processing and 3D visualisation of simulation results. Step-by-step modernisation of a long-lived code base:
+refactoring deeply nested calculation algorithms, native C/C++ libraries via JNA/JNI, code reviews, GitLab CI,
+JUnit and Mockito.
+
+**Research associate and Java developer · TU Berlin · 2011–2014**
+
+Statistical analysis methods for microbiological research data; cleaning and preparing large datasets.
+
+### Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [style_auto_plugin](https://github.com/HeinzDanner/style_auto_plugin) | QGIS plugin in the official plugin repository: rule-based, configurable layer styling with match scoring | Python, PyQGIS, PyQt · 54 tests, GitHub Actions |
+| [deutschland-wetterkarte](https://github.com/HeinzDanner/deutschland-wetterkarte) | Weather map for Germany and Europe: precipitation radar, satellite, 100 DWD stations, forecasts and official warnings — live at [smartcontentstudio.de](https://smartcontentstudio.de) | React, TypeScript, OpenLayers, Node.js · Docker, Caddy |
+| [produktkompass](https://github.com/HeinzDanner/produktkompass) | Web app to look up products, brands, companies and sources, with roles, an audit log and CSV import | Java 21, Spring Boot, Spring Security, JPA, Flyway, PostgreSQL |
+| [ki-werkstatt](https://github.com/HeinzDanner/ki-werkstatt) | Two local-AI projects in development: PDF answers with checked quotes and a safety-first PC agent, built with Claude Code | Python, Ollama, SQLite FTS5, FastAPI, Tkinter |
+
+### Toolbox
+
+- **Java:** Swing, JavaFX, Spring Boot, JPA, JUnit, Mockito
+- **Data:** SQL, PostgreSQL, PostGIS, JSON, XML
+- **GIS:** QGIS and PyQGIS, ArcGIS Pro, OpenLayers, GeoServer
+- **Web:** TypeScript, React, Node.js, HTML, CSS
+- **Ops:** Git, GitLab CI, GitHub Actions, Docker, Linux servers
+- **AI:** local models with Ollama, RAG; AI-assisted development with GitHub Copilot and Claude Code
+
+German (native) · English (C1)
