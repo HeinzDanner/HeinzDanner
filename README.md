@@ -12,7 +12,10 @@ structure.
 **Software developer · CONTECS engineering services, Berlin · 2014–2025**
 
 Java desktop software for SIMDRIVE 3D: Swing and JavaFX user interfaces, a wizard for gear geometry parameters,
-post-processing and 3D visualisation of simulation results. My work included a graphical editor for control loops
+post-processing and 3D visualisation of simulation results. My last and largest project: the new gear element,
+which I built largely on my own after two earlier redesign attempts had stalled – a new data model with migration
+of existing gear models and backward compatibility, the complete new gear UI up to the 3D view, and the gear
+geometry wizard (JavaFX) based on specifications from an engineer. My work also included a graphical editor for control loops
 in the style of Simulink (blocks, signal paths, nested subsystems, undo, JSON files), a 2D model viewer,
 extensions to the 3D chart, calling a native C library for gear calculations via JNA, a custom Swing layout
 manager, a colour preset editor for charts, and importing gear data sheets with rollback on errors. Code reviews
@@ -27,7 +30,7 @@ deputy for the research group's IT.
 
 | Project | What it is | Built with |
 |---|---|---|
-| [style_auto_plugin](https://github.com/HeinzDanner/style_auto_plugin) | QGIS plugin in the official plugin repository: rule-based, configurable layer styling with match scoring | Python, PyQGIS, PyQt · 54 tests, GitHub Actions |
+| [style_auto_plugin](https://github.com/HeinzDanner/style_auto_plugin) | QGIS plugin in the official plugin repository: rule-based, configurable layer styling with match scoring | Python, PyQGIS, PyQt · 171 tests on real in-memory QGIS layers |
 | [deutschland-wetterkarte](https://github.com/HeinzDanner/deutschland-wetterkarte) | Weather map for Germany and Europe: precipitation radar, satellite, 100 DWD stations, forecasts and official warnings — live at [smartcontentstudio.de](https://smartcontentstudio.de) | React, TypeScript, OpenLayers, Node.js · Docker, Caddy |
 | [produktkompass](https://github.com/HeinzDanner/produktkompass) | Web app to look up products, brands, companies and sources, with roles, an audit log and CSV import | Java 21, Spring Boot, Spring Security, JPA, Flyway, PostgreSQL |
 | [ki-werkstatt](https://github.com/HeinzDanner/ki-werkstatt) | Two local-AI projects in development: PDF answers with checked quotes and a safety-first PC agent, built with Claude Code | Python, Ollama, SQLite FTS5, FastAPI, Tkinter |
