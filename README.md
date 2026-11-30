@@ -15,11 +15,13 @@ Java desktop software for SIMDRIVE 3D: Swing and JavaFX user interfaces, a wizar
 post-processing and 3D visualisation of simulation results. My last and largest project: the new gear element,
 which I built largely on my own after two earlier redesign attempts had stalled – a new data model with migration
 of existing gear models and backward compatibility, the complete new gear UI up to the 3D view, and the gear
-geometry wizard (JavaFX) based on specifications from an engineer. My work also included a graphical editor for control loops
-in the style of Simulink (blocks, signal paths, nested subsystems, undo, JSON files), a 2D model viewer,
-extensions to the 3D chart, calling a native C library for gear calculations via JNA, a custom Swing layout
-manager, a colour preset editor for charts, and importing gear data sheets with rollback on errors. Code reviews
-and GitLab CI.
+geometry wizard (JavaFX) based on specifications from an engineer. When I left, it was in production use for
+engine calculations at major car manufacturers.
+
+My work also included a graphical editor for control loops in the style of Simulink (blocks, signal paths, nested
+subsystems, undo, JSON files), a 2D model viewer, extensions to the 3D chart, calling a native C library for gear
+calculations via JNA, a custom Swing layout manager, a colour preset editor for charts, and importing gear data
+sheets with rollback on errors. Code reviews and GitLab CI.
 
 **Research associate · TU Berlin · 2011–2014**
 
