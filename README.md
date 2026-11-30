@@ -1,8 +1,8 @@
 ## Hi, I'm Heinz
 
 **Java developer with 11+ years on SIMDRIVE 3D**, a 3D multibody simulation platform used by car manufacturers
-and suppliers worldwide — after three years of Java in research at TU Berlin. Diplom in biology (equivalent to an
-M.Sc.), FU Berlin, grade "very good". Today I bring Java together with GIS, web maps and local AI.
+and suppliers worldwide. I came to software from science: Diplom in biology (equivalent to an M.Sc.), FU Berlin,
+grade "very good", then lab research at TU Berlin. Today I bring Java together with GIS, web maps and local AI.
 
 What I enjoy most: complex domain logic in long-lived software, and keeping it correct with tests and clean
 structure.
@@ -12,13 +12,14 @@ structure.
 **Software developer · CONTECS engineering services, Berlin · 2014–2025**
 
 Java desktop software for SIMDRIVE 3D: Swing and JavaFX user interfaces, a wizard for gear geometry parameters,
-post-processing and 3D visualisation of simulation results. Step-by-step modernisation of a long-lived code base:
-refactoring deeply nested calculation algorithms, native C/C++ libraries via JNA/JNI, code reviews, GitLab CI,
-JUnit and Mockito.
+post-processing and 3D visualisation of simulation results. My work included calling a native C library for gear
+calculations via JNA, a custom Swing layout manager, a colour preset editor for charts, importing gear data sheets
+with rollback on errors, and moving old models to a new data model. Code reviews and GitLab CI.
 
-**Research associate and Java developer · TU Berlin · 2011–2014**
+**Research associate · TU Berlin · 2011–2014**
 
-Statistical analysis methods for microbiological research data; cleaning and preparing large datasets.
+Bioreactor research: microbial dissolution of iron and manganese deposits in wells by anaerobic bacteria. Also
+deputy for the research group's IT.
 
 ### Projects
 
@@ -31,7 +32,7 @@ Statistical analysis methods for microbiological research data; cleaning and pre
 
 ### Toolbox
 
-- **Java:** Swing, JavaFX, Spring Boot, JPA, JUnit, Mockito
+- **Java:** Swing, JavaFX, JNA, Spring Boot, JPA, JUnit
 - **Data:** SQL, PostgreSQL, PostGIS, JSON, XML
 - **GIS:** QGIS and PyQGIS, ArcGIS Pro, OpenLayers, GeoServer
 - **Web:** TypeScript, React, Node.js, HTML, CSS
