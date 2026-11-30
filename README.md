@@ -12,9 +12,11 @@ structure.
 **Software developer · CONTECS engineering services, Berlin · 2014–2025**
 
 Java desktop software for SIMDRIVE 3D: Swing and JavaFX user interfaces, a wizard for gear geometry parameters,
-post-processing and 3D visualisation of simulation results. My work included calling a native C library for gear
-calculations via JNA, a custom Swing layout manager, a colour preset editor for charts, importing gear data sheets
-with rollback on errors, and moving old models to a new data model. Code reviews and GitLab CI.
+post-processing and 3D visualisation of simulation results. My work included a graphical editor for control loops
+in the style of Simulink (blocks, signal paths, nested subsystems, undo, JSON files), a 2D model viewer,
+extensions to the 3D chart, calling a native C library for gear calculations via JNA, a custom Swing layout
+manager, a colour preset editor for charts, and importing gear data sheets with rollback on errors. Code reviews
+and GitLab CI.
 
 **Research associate · TU Berlin · 2011–2014**
 
@@ -32,7 +34,7 @@ deputy for the research group's IT.
 
 ### Toolbox
 
-- **Java:** Swing, JavaFX, JNA, Spring Boot, JPA, JUnit
+- **Java:** Swing, JavaFX, JNA, Spring Boot, JPA, JUnit, Mockito
 - **Data:** SQL, PostgreSQL, PostGIS, JSON, XML
 - **GIS:** QGIS and PyQGIS, ArcGIS Pro, OpenLayers, GeoServer
 - **Web:** TypeScript, React, Node.js, HTML, CSS
